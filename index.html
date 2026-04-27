@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sreenidhi's Digital Birthday Journal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Dancing+Script:wght@400..700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    
+    <!-- Floating Blooms -->
+    <div class="bloom" style="top: 10%; left: 10%; width: 50px;">🌸</div>
+    <div class="bloom" style="top: 70%; left: 80%; width: 70px;">✨</div>
+    <div class="bloom" style="top: 40%; left: 90%; width: 40px;">💖</div>
+    <div class="bloom" style="top: 85%; left: 15%; width: 60px;">🌸</div>
+
+    <!-- Intro Loader -->
+    <div id="intro-loader" class="intro-overlay">
+        <div class="intro-panels">
+            <div class="panel panel-1"></div>
+            <div class="panel panel-2"></div>
+            <div class="panel panel-3"></div>
+            <div class="panel panel-4"></div>
+        </div>
+        <div class="intro-content-overlay">
+            <h1 id="intro-date" class="panel-date">28.04</h1>
+            <h1 id="intro-message" class="intro-wish hidden">The Sreenidhi Story...</h1>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="hidden" style="opacity: 0;">
+        
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-slider-container">
+                <div class="hero-slider-track">
+                    <img src="images/sree_1.jpeg" class="hero-img" alt="Sreenidhi 1">
+                    <img src="images/sree_2.jpeg" class="hero-img" alt="Sreenidhi 2">
+                    <img src="images/sree_3.jpeg" class="hero-img" alt="Sreenidhi 3">
+                </div>
+            </div>
+            <div class="hero-content">
+                <h1>Happy Birthday,<br>Sreenidhi</h1>
+                <p class="subtitle">A journey of beauty, grace, and endless joy. Today, we celebrate the magic that is you.</p>
+            </div>
+        </section>
+
+        <!-- Timeline -->
+        <section class="timeline">
+            <h2 class="section-title" style="text-align: center; font-size: 4rem; margin-bottom: 100px; color: #ff758c;">Chapters of You</h2>
+            
+            <!-- Chapter 1 -->
+            <div class="timeline-item reveal">
+                <div class="image-mask">
+                    <img src="images/sree_child.jpeg" alt="Childhood">
+                </div>
+                <div class="timeline-text">
+                    <h3>The Beginning</h3>
+                    <p>Where the story first unfolded in shades of innocence and wonder. A time of small steps that led to a lifetime of grace. Every childhood smile was a promise of the incredible woman you are today—full of light, laughter, and a heart that shines brighter with every passing year. This is where the magic first sparked, blooming into the beautiful journey we celebrate today.</p>
+                </div>
+            </div>
+
+            <!-- Loved Ones -->
+            <div class="loved-ones-section">
+                <h2 style="text-align: center; font-size: 3rem; color: #ff758c;">The Loved Ones</h2>
+                <div class="loved-ones-container">
+                    <div class="loved-one-circle reveal">
+                        <img src="images/sreee_yuva.jpeg" alt="Loved One">
+                    </div>
+                    <div class="loved-one-circle reveal">
+                        <img src="images/sree_frd.jpeg" alt="Friend">
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Features -->
+        <div class="floating-controls" style="position: fixed; bottom: 30px; right: 30px; z-index: 100;">
+        </div>
+
+        <section class="footer" style="padding: 100px 0; text-align: center;">
+            <button id="virtual-toast" class="toast-btn">Virtual Toast</button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
